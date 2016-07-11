@@ -118,17 +118,27 @@ _finishing a playable build_
 
 * Think out a score system, based on time system
 * Finish objects physics layout and user interactions
-
+* Polish the above functions
+* Make all the objects above and better to finish them all
+* Keep it simple
 
 #### Week 3
-* 
+* Polish all the objects made in last week
+* Game center design and implementation 
+* Facebook connection and share functions
+* Home scene and level scene final UI implementation
+* Think out more levels and challenges 
+* Keep it simple
 
 #### Week 4
 * Finish all core gameplay
+* Player can play this game based on game center 
+* Keep it simple
 
 #### Week 5
 _starting the polish_
-* 
+* Polish the game play
+* Make a Chinese version
 
 #### Week 6
 _submitting to the App Store_
